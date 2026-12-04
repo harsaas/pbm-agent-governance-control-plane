@@ -1,0 +1,13 @@
+schema_version: 1
+
+task_boundaries:
+  signals:
+    - read_to_write_transition
+    - time_gap
+  time_gap_seconds: 30
+
+high_consequence:
+  tools:
+    - "approve_claim_payout:claims_adjudication"
+    - "email_external_vendor:external_email"
+    - "save_patient_memory:long_term_memory"

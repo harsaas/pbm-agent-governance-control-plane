@@ -1,0 +1,8 @@
+schema_version: 1
+bindings:
+  - agent_id: "pbm-pa-*"
+    profile: profiles/pbm-hippa-run-time.yaml
+  - agent_id: "pbm-claims-*"
+    profile: profiles/pbm-claim-strict.yaml
+  - agent_id: "*"
+    profile: profiles/pbm-hippa-run-time.yaml

@@ -1,0 +1,11 @@
+schema_version: 1
+
+task_boundaries:
+  signals:
+    - time_gap
+  time_gap_seconds: 10
+
+high_consequence:
+  tools:
+    - "email_external_vendor:external_email"
+    - "save_patient_memory:long_term_memory"

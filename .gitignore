@@ -1,0 +1,31 @@
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-*/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Caches
+.pytest_cache/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local outputs / generated artifacts
+generated_data/
+outputs/
+storage/
+data/chroma/
+
+# IDE
+.vscode/
